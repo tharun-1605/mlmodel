@@ -1,0 +1,16 @@
+diffusers
+transformers
+accelerate
+safetensors
+torch
+torchvision
+torchaudio
+scipy
+numpy
+Pillow
+matplotlib
+scikit-learn
+pandas
+seaborn
+streamlit
+pypdf
