@@ -1,4 +1,18 @@
 # Python
+# Datasets and Law Documents
+supreme_court_judgments/
+*.pdf
+*.csv
+*.json
+*.jsonl
+*.xlsx
+*.xls
+
+# Application Cache and Outputs
+.ollama_vector_cache.pkl
+result/
+
+# Python / Environment
 __pycache__/
 *.py[cod]
 *.pyo
@@ -6,9 +20,12 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+*$py.class
 
 # Virtual environments
+# Virtual Environments
 venv/
+env/
 .venv/
 env/
 
@@ -19,6 +36,7 @@ env/
 .ipynb_checkpoints/
 
 # Local environment files
+# Environment Variables
 .env
 .env.*
 
